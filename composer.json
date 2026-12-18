@@ -1,11 +1,12 @@
 {
-    "name": "ibexa/cron",
+    "name": "se7enxweb/cron",
     "license": "(GPL-2.0-only or proprietary)",
     "description": "Simple cron bundle for Ibexa",
     "type": "ibexa-bundle",
     "replace": {
         "ezsystems/ezstudio-cron": "*",
-        "ezsystems/ezplatform-cron": "*"
+        "ezsystems/ezplatform-cron": "*",
+        "ibexa/cron": "*"
     },
     "autoload": {
         "psr-4": {
@@ -22,7 +23,7 @@
         }
     },
     "require": {
-        "php": ">=8.5",
+        "php": ">=8.4",
         "dragonmantank/cron-expression": "^3.6",
         "ibexa/core": "~6.0.x-dev",
         "symfony/config": "^8.1",

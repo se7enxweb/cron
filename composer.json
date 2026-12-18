@@ -6,7 +6,7 @@
     "replace": {
         "ezsystems/ezstudio-cron": "*",
         "ezsystems/ezplatform-cron": "*",
-        "ibexa/cron": "*"
+        "ibexa/cron": "^6.0"
     },
     "autoload": {
         "psr-4": {

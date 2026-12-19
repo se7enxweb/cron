@@ -26,7 +26,7 @@
         "php": ">=8.3 <8.8",
         "cron/cron": "^1.4",
         "se7enxweb/exponential-platform-dxp-core": "^5.1.4",
-        "se7enxweb/synergy": "~7.4.28",
+        "se7enxweb/synergy": "~7.4.29",
         "symfony/deprecation-contracts": "^3.0"
     },
     "require-dev": {

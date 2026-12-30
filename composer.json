@@ -1,6 +1,6 @@
 {
     "name": "se7enxweb/cron",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "description": "Simple cron bundle for Ibexa",
     "type": "ibexa-bundle",
     "replace": {
